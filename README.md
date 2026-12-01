@@ -8,7 +8,11 @@
 💬 Ask me about **[Python or anything else](https://github.com/KennyHacrt/KennyHacrt/issues)**.  
 ⚡ I’d love to be invited to **any interesting projects you have!**
 
-**[View projects ↗](https://kennyhacrt.github.io/portfolio/)**　·　[LinkedIn](https://linkedin.com/in/ming-hin-lee-31a10331b)　·　[Email](mailto:lee.mh.kenny@gmail.com)
+<p>
+  <a href="https://kennyhacrt.github.io/portfolio/"><img src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/button-projects.svg" width="138" height="44" alt="View projects"></a>
+  <a href="https://linkedin.com/in/ming-hin-lee-31a10331b"><img src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/button-linkedin.svg" width="108" height="44" alt="LinkedIn"></a>
+  <a href="mailto:lee.mh.kenny@gmail.com"><img src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/button-email.svg" width="87" height="44" alt="Email"></a>
+</p>
 
 ## Languages, frameworks & tools
 
