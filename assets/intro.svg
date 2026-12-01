@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="240" viewBox="0 0 1040 240" role="img" aria-labelledby="t"><title id="t">Hi there! I'm Kenny Lee! A passionate software developer from Hong Kong.</title>
+<defs><clipPath id="type"><rect class="reveal" x="0" y="0" height="240" width="1040"/></clipPath></defs>
+<style>.reveal{animation:type 7s steps(13,end) infinite}@keyframes type{0%{width:24px}24%,100%{width:740px}}@media(prefers-reduced-motion:reduce){.reveal{animation:none}}</style>
+<rect width="1040" height="240" rx="12" fill="#F7F7F2"/>
+<g font-family="Segoe UI,Arial,sans-serif"><circle cx="38" cy="39" r="5" fill="#254FE4"/><text x="55" y="45" font-size="19" fill="#254FE4">Hi there! 👋</text>
+<text x="29" y="146" clip-path="url(#type)" font-size="86" font-weight="700" letter-spacing="-3" fill="#171C22">I’m Kenny Lee!</text>
+<text x="34" y="201" font-size="24" fill="#505963">A passionate software developer from Hong Kong.</text></g>
+<g fill="#254FE4" transform="translate(844 49)"><path d="M0 0h31v143H0z M40 62l52-62h42L69 76l67 67H92L40 91Z"/></g></svg>

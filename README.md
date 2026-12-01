@@ -1,76 +1,42 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=KennyHacrt.KennyHacrt" />
- 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Kenny+Lee!;" />
-</h1>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/intro-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/intro.svg" alt="Hi there! I'm Kenny Lee! A passionate software developer from Hong Kong.">
+</picture>
 
-<h3 align="center">A passionate software developer from Hong Kong </h3>
-
-<br/>
-
-<div align="center">
- 
- 🔭 I’m currently working on **a proposal for projects that benefit our community**
- 
- 🌱 I’m currently learning **Machine Learning Algorithms**
-
-💬 Ask me about **Python, ... or anything [here](https://github.com/KennyHacrt/KennyHacrt/issues)**
-
+🔭 I’m currently working on **a proposal for projects that benefit our community**.  
+🌱 I’m currently learning **Machine Learning Algorithms**.  
+💬 Ask me about **[Python or anything else](https://github.com/KennyHacrt/KennyHacrt/issues)**.  
 ⚡ I’d love to be invited to **any interesting projects you have!**
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:lee.mh.kenny@gmail.com ">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/ming-hin-lee-31a10331b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://kennyhacrt.github.io/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
+**[View projects ↗](https://kennyhacrt.github.io/portfolio/)**　·　[LinkedIn](https://linkedin.com/in/ming-hin-lee-31a10331b)　·　[Email](mailto:lee.mh.kenny@gmail.com)
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=html,vscode,github,r,discord,replit" />
-    <img src="https://skillicons.dev/icons?i=python,cpp,java,mysql" /><br>
-</div>
+## Languages, frameworks & tools
 
-<br/>
-<hr/>
+<p>
+  <img width="440" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/tools-1.svg" alt="HTML, VS Code, GitHub, R, Discord">
+  <img width="440" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/tools-2.svg" alt="Replit, Python, C++, Java, MySQL">
+</p>
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
+## My contributions
 
-<hr/>
+<img width="100%" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/contribution-dragon.svg" alt="A little blue dragon moves through my contribution grid. Each collected square sends out a ripple.">
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <img width=390 src="https://streak-stats.demolab.com/?user=KennyHacrt&count_private=true&theme=great-gatsby&border_radius=10" alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=KennyHacrt&count_private=true&show_icons=true&theme=great-gatsby&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=KennyHacrt&hide=HTML&langs_count=8&layout=compact&theme=great-gatsby&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
+## Stats
 
-<br/><br/>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/dashboard-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/KennyHacrt/KennyHacrt/main/assets/dashboard.svg" alt="GitHub activity, contribution streaks and the eight most-used languages.">
+</picture>
 
-<hr/>
+<details>
+<summary>View live stats and date ranges</summary>
 
-<br/>
+![GitHub streaks](https://streak-stats.demolab.com/?user=KennyHacrt)
+![GitHub stats](https://github-readme-stats-salesp07.vercel.app/api?username=KennyHacrt&count_private=true&show_icons=true&rank_icon=github)
+![Language usage](https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=KennyHacrt&hide=HTML&langs_count=8&layout=compact&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats)
 
-<div align="center">
-<a  target='_blank'><img height='64' style='border:0px;height:64px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-</div>
+</details>
 
-<br/>
+---
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=KennyHacrt.KennyHacrt&amp;left_text=Profile%20views&amp;left_color=%23254FE4&amp;right_color=%23254FE4" alt="Profile view count">　<img height="22" src="https://storage.ko-fi.com/cdn/kofi1.png?v=3" alt="Buy me a coffee at Ko-fi">
