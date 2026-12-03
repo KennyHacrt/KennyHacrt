@@ -2,20 +2,20 @@
 <title id="title">GitHub activity and language usage</title>
 <rect width="500" height="658" rx="12" fill="#F7F7F2"/><g font-family="Segoe UI,Arial,sans-serif">
 <text x="24" y="37" font-size="22" font-weight="700" fill="#171C22" text-anchor="start">GitHub activity</text>
-<text x="476" y="36" font-size="16" font-weight="400" fill="#505963" text-anchor="end">2026-12-01</text>
-<text x="24" y="110" font-size="54" font-weight="700" fill="#254FE4" text-anchor="start">748</text>
+<text x="476" y="36" font-size="16" font-weight="400" fill="#505963" text-anchor="end">2026-12-03</text>
+<text x="24" y="110" font-size="54" font-weight="700" fill="#254FE4" text-anchor="start">798</text>
 <text x="24" y="138" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Contributions</text>
 <text x="24" y="163" font-size="13" font-weight="400" fill="#505963" text-anchor="start">Since Sep 2023</text>
-<text x="175" y="110" font-size="54" font-weight="700" fill="#171C22" text-anchor="start">3</text>
+<text x="175" y="110" font-size="54" font-weight="700" fill="#171C22" text-anchor="start">4</text>
 <text x="175" y="138" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Current streak</text>
-<text x="175" y="163" font-size="13" font-weight="400" fill="#505963" text-anchor="start">Nov 29 – Dec 1</text>
+<text x="175" y="163" font-size="13" font-weight="400" fill="#505963" text-anchor="start">Nov 29 – Dec 2</text>
 <text x="325" y="110" font-size="54" font-weight="700" fill="#171C22" text-anchor="start">9</text>
 <text x="325" y="138" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Longest streak</text>
 <text x="325" y="163" font-size="13" font-weight="400" fill="#505963" text-anchor="start">Nov 11 – Nov 19</text>
 <path d="M24 185H476" stroke="#DCE0DB"/>
 <text x="24" y="231" font-size="32" font-weight="700" fill="#171C22" text-anchor="start">11</text>
 <text x="24" y="255" font-size="15" font-weight="400" fill="#505963" text-anchor="start">Stars earned</text>
-<text x="175" y="231" font-size="32" font-weight="700" fill="#171C22" text-anchor="start">431</text>
+<text x="175" y="231" font-size="32" font-weight="700" fill="#171C22" text-anchor="start">481</text>
 <text x="175" y="255" font-size="15" font-weight="400" fill="#505963" text-anchor="start">Commits · 2026</text>
 <text x="325" y="231" font-size="32" font-weight="700" fill="#171C22" text-anchor="start">1</text>
 <text x="325" y="255" font-size="15" font-weight="400" fill="#505963" text-anchor="start">Pull requests</text>
@@ -26,27 +26,27 @@
 <path d="M24 349H476" stroke="#DCE0DB"/>
 <text x="24" y="387" font-size="22" font-weight="700" fill="#171C22" text-anchor="start">Most used languages</text>
 <text x="24" y="423" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Java</text>
-<text x="228" y="423" font-size="15" font-weight="400" fill="#505963" text-anchor="end">32.19%</text>
-<path d="M24 432H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 432h65.67" stroke="#254FE4" stroke-width="3"/>
+<text x="228" y="423" font-size="15" font-weight="400" fill="#505963" text-anchor="end">32.96%</text>
+<path d="M24 432H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 432h67.24" stroke="#254FE4" stroke-width="3"/>
 <text x="24" y="475" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Python</text>
-<text x="228" y="475" font-size="15" font-weight="400" fill="#505963" text-anchor="end">30.30%</text>
-<path d="M24 484H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 484h61.81" stroke="#254FE4" stroke-width="3"/>
+<text x="228" y="475" font-size="15" font-weight="400" fill="#505963" text-anchor="end">29.47%</text>
+<path d="M24 484H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 484h60.12" stroke="#254FE4" stroke-width="3"/>
 <text x="24" y="527" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">JavaScript</text>
-<text x="228" y="527" font-size="15" font-weight="400" fill="#505963" text-anchor="end">10.18%</text>
-<path d="M24 536H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 536h20.77" stroke="#254FE4" stroke-width="3"/>
+<text x="228" y="527" font-size="15" font-weight="400" fill="#505963" text-anchor="end">9.98%</text>
+<path d="M24 536H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 536h20.36" stroke="#254FE4" stroke-width="3"/>
 <text x="24" y="579" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">SCSS</text>
-<text x="228" y="579" font-size="15" font-weight="400" fill="#505963" text-anchor="end">9.39%</text>
-<path d="M24 588H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 588h19.16" stroke="#254FE4" stroke-width="3"/>
+<text x="228" y="579" font-size="15" font-weight="400" fill="#505963" text-anchor="end">8.99%</text>
+<path d="M24 588H228" stroke="#DCE0DB" stroke-width="3"/><path d="M24 588h18.34" stroke="#254FE4" stroke-width="3"/>
 <text x="259" y="423" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">Jupyter Notebook</text>
-<text x="463" y="423" font-size="15" font-weight="400" fill="#505963" text-anchor="end">8.28%</text>
-<path d="M259 432H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 432h16.89" stroke="#254FE4" stroke-width="3"/>
+<text x="463" y="423" font-size="15" font-weight="400" fill="#505963" text-anchor="end">7.93%</text>
+<path d="M259 432H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 432h16.18" stroke="#254FE4" stroke-width="3"/>
 <text x="259" y="475" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">CSS</text>
-<text x="463" y="475" font-size="15" font-weight="400" fill="#505963" text-anchor="end">4.51%</text>
-<path d="M259 484H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 484h9.20" stroke="#254FE4" stroke-width="3"/>
+<text x="463" y="475" font-size="15" font-weight="400" fill="#505963" text-anchor="end">5.74%</text>
+<path d="M259 484H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 484h11.71" stroke="#254FE4" stroke-width="3"/>
 <text x="259" y="527" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">C++</text>
-<text x="463" y="527" font-size="15" font-weight="400" fill="#505963" text-anchor="end">3.72%</text>
-<path d="M259 536H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 536h7.59" stroke="#254FE4" stroke-width="3"/>
+<text x="463" y="527" font-size="15" font-weight="400" fill="#505963" text-anchor="end">3.57%</text>
+<path d="M259 536H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 536h7.28" stroke="#254FE4" stroke-width="3"/>
 <text x="259" y="579" font-size="16" font-weight="400" fill="#171C22" text-anchor="start">R</text>
-<text x="463" y="579" font-size="15" font-weight="400" fill="#505963" text-anchor="end">1.44%</text>
-<path d="M259 588H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 588h2.94" stroke="#254FE4" stroke-width="3"/>
+<text x="463" y="579" font-size="15" font-weight="400" fill="#505963" text-anchor="end">1.38%</text>
+<path d="M259 588H463" stroke="#DCE0DB" stroke-width="3"/><path d="M259 588h2.82" stroke="#254FE4" stroke-width="3"/>
 </g></svg>
